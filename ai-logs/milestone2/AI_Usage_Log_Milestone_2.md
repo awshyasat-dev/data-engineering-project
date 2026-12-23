@@ -12,4 +12,3 @@ ChatGPT was used to assist with the following tasks in this project:
 
 5. **Final Report:** Helping prepare the Milestone 2 report and make the requested changes to the clustering figure, missing-values clarification, and report sections.
 
-The student reviewed the AI-assisted work and is responsible for checking and understanding the final code, results, and report.
