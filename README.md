@@ -103,3 +103,67 @@ Each visualization is accompanied by an analytical question and a short interpre
 ---
 
 For detailed profiling results, cleaning rationale, charts, and the full explanations, see the Milestone 1 report.
+
+# REST Countries — Milestone 2
+
+## Overview
+This milestone focuses on data preprocessing, feature engineering, machine learning, and interactive data visualization using a country dataset.
+
+## Project Components
+
+### 1. Feature Engineering
+Five new features were created:
+- `PopulationDensity`
+- `NumberOfLanguages`
+- `NumberOfBorders`
+- `NumberOfCurrencies`
+- `RegionalPopulationShare`
+
+### 2. Machine Learning
+K-Means clustering was applied using the five engineered features after scaling them with `StandardScaler`.
+
+- Number of clusters: 3
+- Silhouette Score: 0.6071
+
+### 3. Interactive Dashboard
+An interactive dashboard was developed using Streamlit, Pandas, and Plotly.
+
+It includes:
+- Key performance indicators (KPIs).
+- Country, region, and cluster filters.
+- Interactive world map.
+- Data visualizations and charts.
+- Country data table.
+- Clustering results summary.
+
+## Files
+
+| File | Description |
+|---|---|
+| `app.py` | Streamlit dashboard application |
+| `dashboard_data.csv` | Dataset containing engineered features and clustering results |
+| `requirements.txt` | Required Python libraries |
+
+## How to Run
+
+1. Install the required libraries:
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+2. Run the dashboard:
+
+   ```bash
+   streamlit run app.py
+   ```
+
+## Tools & Technologies
+- Python
+- Pandas
+- Scikit-learn
+- Streamlit
+- Plotly
+- Jupyter Notebook
+
+For more details, please refer to the Milestone 2 Final Report.
